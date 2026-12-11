@@ -1,7 +1,11 @@
-# Customer Churn Prediction — E-Commerce ML Classification Study
+## Research Publication
 
-> **Co-authored research published at IEEE** — Performance Evaluation of Classification Models for E-Commerce Customer Churn Prediction  
-> *School of Computer Engineering, KIIT Deemed to be University*
+This project is part of a peer-reviewed study accepted for IEEE publication:
+
+> **"Performance Evaluation of Classification Models for E-Commerce Customer Churn Prediction"**  
+> Dhruv Saxena, **Armita Patro**, Diya Agarwal, Jay Prakash Singh, Sonal Jain, Mahendra Kumar Gourisaria  
+> School of Computer Engineering, KIIT Deemed to be University, Bhubaneswar
+
 
 ---
 
@@ -109,63 +113,11 @@ customer-churn-prediction/
 └── requirements.txt                  # Dependencies
 ```
 
----
-
-## Research Publication
-
-This project is part of a peer-reviewed study accepted for IEEE publication:
-
-> **"Performance Evaluation of Classification Models for E-Commerce Customer Churn Prediction"**  
-> Dhruv Saxena, **Armita Patro**, Diya Agarwal, Jay Prakash Singh, Sonal Jain, Mahendra Kumar Gourisaria  
-> School of Computer Engineering, KIIT Deemed to be University, Bhubaneswar
-
----
-
-## Requirements
-
-```
-pandas
-numpy
-scikit-learn
-xgboost
-lightgbm
-imbalanced-learn
-matplotlib
-seaborn
-```
-
----
-
-## Author
-
-**Armita Patro**  
-B.Tech CSE, KIIT University  
-[LinkedIn](https://linkedin.com/in/armitapatro) · [GitHub](https://github.com/Armita-07) · armitapatro77@gmail.com
-
 # Customer Churn Prediction – Machine Learning Research
 
 **An IEEE-published research study on the comparative evaluation of machine learning classification models for e-commerce customer churn prediction.**
 
-\<details> \<summary>\<strong>Research Publication\</strong>\</summary>
-
-- **Publication:** IEEE Xplore
-- **Paper Title:** Performance Evaluation of Classification Models for E-Commerce Customer Churn Prediction
-- **Authors:** Dhruv Saxena, Armita Patro, Diya Agarwal, Jay Prakash Singh, Sonal Jain, Mahendra Kumar Gourisaria
-- **Institution:** School of Computer Engineering, KIIT Deemed to be University, Bhubaneswar, India
-- **DOI:** 10.1109/CINE68769.2026.11502610
-- **Publication Status:** Published
-
 **Official Publication:** [Read the Research Paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11502610)
-
-\</details>
-
----
-
-## Project Overview
-
-This research investigates the effectiveness of different machine learning classification algorithms in predicting customer churn in e-commerce platforms.
-
-The study focuses on identifying customers who are likely to discontinue their engagement with a platform, enabling businesses to develop proactive customer retention strategies.
 
 ## Research Objectives
 
@@ -186,17 +138,6 @@ The study focuses on identifying customers who are likely to discontinue their e
 8. XGBoost
 9. LightGBM
 
-## Methodology
-
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Missing Value Imputation
-- Categorical Encoding and Feature Scaling
-- SMOTE for Class Imbalance Handling
-- Stratified Train-Test Split
-- Model Training and Evaluation
-- Hyperparameter Tuning
-
 ## Results
 
 LightGBM achieved the best overall performance in the comparative evaluation.
@@ -208,9 +149,6 @@ LightGBM achieved the best overall performance in the comparative evaluation.
 | Recall            |    0.890 |
 | Precision         |    0.921 |
 
-## Technology Stack
-
-Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Imbalanced-learn, Matplotlib and Seaborn.
 
 ## Repository
 
@@ -219,10 +157,3 @@ The repository contains the implementation notebook, data preprocessing workflow
 **Research Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11502610)
 
 **Source Code:** [GitHub Repository](https://github.com/Armita-07/Customer-Churn-Prediction)
-
-## Author
-
-**Armita Patro**
-B.Tech – Computer Science and Engineering
-KIIT Deemed to be University
- 
